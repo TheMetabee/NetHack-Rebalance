@@ -4350,8 +4350,6 @@ wake_msg(struct monst *mtmp, boolean interesting)
 void
 wakeup(struct monst *mtmp, boolean via_attack)
 {
-    boolean was_sleeping = mtmp->msleeping;
-
     wake_msg(mtmp, via_attack);
     mtmp->msleeping = 0;
     if (M_AP_TYPE(mtmp) != M_AP_NOTHING) {
@@ -4368,8 +4366,6 @@ wakeup(struct monst *mtmp, boolean via_attack)
     if (via_attack) {
         boolean was_peaceful = mtmp->mpeaceful;
 
-        if (was_sleeping)
-            growl(mtmp);
         setmangry(mtmp, TRUE);
         if (was_peaceful) {
             if (mtmp->ispriest && *in_rooms(mtmp->mx, mtmp->my, TEMPLE))
@@ -4413,7 +4409,6 @@ wake_nearto_core(coordxy x, coordxy y, int distance, boolean petcall)
             }
         }
     }
-    disturb_buried_zombies(x, y);
 }
 
 void

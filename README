@@ -49,6 +49,14 @@ Hero and items
   - Excalibur is as easy to get for non-Knights as for Knights.
   - No early supply chests or guaranteed food on the Mines branch level.
   - Potion odds and prices are those of 3.6.7.
+  - Riding does not cancel stealth, and a ring of stealth does not stop
+    you leaving tracks, both as in 3.6.7.  Roles gain stealth at the same
+    levels as in 5.0.
+  - A sleeping monster that you attack does not growl as it wakes.
+  - Other noises added since 3.6.7 keep their messages but wake nothing:
+    cursing, howling, trumpeting, burping, coughing, digging, explosions
+    and the like.  Walking or dropping things near buried corpses does not
+    hurry them into zombies.
 
 Levels and display
   - Special levels are never flipped.

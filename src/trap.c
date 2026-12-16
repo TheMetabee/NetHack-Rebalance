@@ -3579,7 +3579,6 @@ launch_obj(
                 x2 = x, y2 = y; /* object stops here */
                 if (!Deaf)
                     pline("Thump!");
-                wake_nearto(x2, y2, 16);
                 break;
             }
         }

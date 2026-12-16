@@ -4270,7 +4270,6 @@ boomhit(struct obj *obj, int dx, int dy)
             Soundeffect(se_boomerang_klonk, 75);
             if (!Deaf)
                 pline("Klonk!");
-            wake_nearto(gb.bhitpos.x, gb.bhitpos.y, 20);
             break; /* boomerang falls on sink */
         }
         /* ct==0, initial position, we want next delta to be same;

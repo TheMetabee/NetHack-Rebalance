@@ -1231,8 +1231,6 @@ extern int wiz_debug_cmd_traveldisplay(void);
 extern boolean u_rooted(void);
 extern void notice_mon(struct monst *) NONNULLARG1;
 extern void notice_all_mons(boolean);
-extern void impact_disturbs_zombies(struct obj *, boolean) NONNULLARG1;
-extern void disturb_buried_zombies(coordxy, coordxy);
 extern boolean u_maybe_impaired(void);
 extern const char *u_locomotion(const char *) NONNULLARG1;
 extern boolean handle_tip(int);
@@ -2538,7 +2536,6 @@ extern void nhassert_failed(const char *, const char *, int);
 
 extern void set_uasmon(void);
 extern void float_vs_flight(void);
-extern void steed_vs_stealth(void);
 extern void change_sex(void);
 extern void livelog_newform(boolean, int, int);
 extern void polyself(int);
@@ -3025,7 +3022,6 @@ extern void globby_bill_fixup(struct obj *, struct obj *) NONNULLARG12;
 extern void credit_report(struct monst *shkp, int idx,
                           boolean silent) NONNULLARG1;
 extern void use_unpaid_trapobj(struct obj *, coordxy, coordxy) NONNULLARG1;
-extern void noisy_shop(struct mkroom *);
 extern const char *says(void);
 
 

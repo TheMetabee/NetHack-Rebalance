@@ -4549,7 +4549,6 @@ mhitm_ad_dgst(
             SetVoice(magr, 0, 80, 0);
             verbalize("Burrrrp!");
         }
-        wake_nearto(magr->mx, magr->my, 2 * 2); /* Burrrrp! */
         mhm->damage = mdef->mhp;
         /* Use up amulet of life saving */
         if ((obj = mlifesaver(mdef)) != 0)
@@ -4940,7 +4939,6 @@ explum(struct monst *mdef, struct attack *mattk)
     default:
         break;
     }
-    wake_nearto(u.ux, u.uy, 7 * 7); /* same radius as exploding monster */
     return M_ATTK_HIT;
 }
 
