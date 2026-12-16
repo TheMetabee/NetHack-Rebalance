@@ -101,7 +101,7 @@ Windows.
 Source, license and changes
 ---------------------------
 
-Based on the official NetHack-5.0 branch at commit d418ff5ff:
+Based on the official NetHack-5.0 branch at commit 9485dd9df:
     https://github.com/NetHack/NetHack
 
 NetHack is distributed under the NetHack General Public License.  Read the
