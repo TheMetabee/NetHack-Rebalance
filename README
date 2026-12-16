@@ -32,7 +32,8 @@ Monsters
   - Riders, shopkeepers, priests and quest leaders cannot break boulders.
   - Monsters with nowhere to move no longer use escape items.
   - Spellcasters choose their spells as in 3.6.7, which means fewer
-    summonings.  What each spell does is unchanged from 5.0.
+    summonings.  Summoning monsters or insects has no extra cooldown, and
+    insects arrive in 3.6.7 numbers.  Other spell effects are as in 5.0.
   - Monsters do not loot containers or go out of their way to take them.
   - Conflict works while you are invisible.  The charisma check remains.
   - Exploding spheres have the 3.6.7 effects, but keep the 3x3 blast.
