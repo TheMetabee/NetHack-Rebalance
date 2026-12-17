@@ -634,6 +634,8 @@ restgamestate(NHFILE *nhfp)
     urealtime.start_timing = getnow();
 
     set_uasmon();
+    /* games saved by builds in which riding blocked stealth */
+    BStealth = 0L;
 #ifdef CLIPPING
     cliparound(u.ux, u.uy);
 #endif
